@@ -4,8 +4,6 @@ public class Employee {
         Employ e2 = new Employ(2,"ABC",4000);
 
         e2.displaydetails();
-
-
     }
 }
 
